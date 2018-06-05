@@ -1,3 +1,22 @@
+alignment is specified, default alignment is left.
+
+[[gollum.png|float]]
+By default text will fill up all the space around the image. 
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
 正常的文本
 
 一级大标题用一个#号
