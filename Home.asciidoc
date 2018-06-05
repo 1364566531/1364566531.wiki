@@ -1,8 +1,11 @@
 alignment is specified, default alignment is left.
 
-:blush:  
+:blush:
+:smile:  
+  
 
 ![中软卓越logo]()
+
 By default text will fill up all the space around the image. 
   
   
