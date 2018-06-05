@@ -4,7 +4,7 @@
 
 ***mark***
 
-~~mark~~
+~mark~
 
 ##title  
 
