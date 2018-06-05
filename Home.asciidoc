@@ -2,7 +2,11 @@ alignment is specified, default alignment is left.
 
 :blush:
 :smile:  
-  
+
+*斜体1* _斜体2_
+
+**粗体1** __粗体2__  
+ 
 ***斜粗体1*** ___斜粗体2___   
 
 ![中软卓越logo](www.acfun.com)
