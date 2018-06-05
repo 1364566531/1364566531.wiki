@@ -4,7 +4,7 @@ alignment is specified, default alignment is left.
 :smile:  
   
 
-![中软卓越logo]()
+![中软卓越logo](www.acfun.com)
 
 By default text will fill up all the space around the image. 
   
